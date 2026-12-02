@@ -24,3 +24,14 @@ Replace each with the full-resolution export, keeping the same name (JPG, about 
 | 10.jpg | Door with light spilling through | Film 07 The Exit |
 
 Fonts: Instrument Serif, Instrument Sans, IBM Plex Mono — SIL Open Font License (assets/fonts).
+
+## Full-quality photos from Figma
+
+In the Figma file, the ten image frames are named `01`–`10` and already have a JPG export setting.
+Select all ten → Export → you get `01.jpg` … `10.jpg`. Replace the files in `assets/footage/` with them.
+(Downloading straight from figma.com is blocked in the Claude workspace, so the export has to be done in Figma.)
+
+## Instagram carousel
+
+Page "Instagram — Obscura" in the same Figma file: 1080×1350 slides with PNG export settings.
+Slides 1–4 were built; `figma/carousel-slides-5-8.js` builds slides 5–8 (needs Figma MCP allowance).
