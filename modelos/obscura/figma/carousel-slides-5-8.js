@@ -81,6 +81,4 @@ const s6 = slide(6, T, H.stones, "// 05. Tratamentos", [["Um tratamento ", false
 const s7 = slide(7, T, H.studio, "// 06. Marcação", [["Marcar em ", false], ["menos de um minuto.", true]], "Formulário com validação e confirmação na própria página. Pensado primeiro para o telemóvel.");
 const s8 = slide(8, T, H.door, "// 07. O teu negócio", [["Queres um site ", false], ["assim?", true]], "Envia-nos mensagem e mostramos-te como ficaria com a tua marca.",
   { note: "Obscura Skin Lab é uma marca fictícia, criada como demonstração. Imagens geradas com IA." });
-await s1Screenshot();
-async function s1Screenshot() { return null; }
 return { createdNodeIds: [s5.id, s6.id, s7.id, s8.id] };
